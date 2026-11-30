@@ -118,3 +118,5 @@ function drawHealthBar(fighter, x, y) {
 
 ### 11/30/26:
 I will now make a background for my game using a function then adding a background image as instructed in phaser.
+
+this.add image (400,300,sky)
