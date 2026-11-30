@@ -120,3 +120,16 @@ function drawHealthBar(fighter, x, y) {
 I will now make a background for my game using a function then adding a background image as instructed in phaser.
 
 this.add image (400,300,sky)
+ {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #fbbf24;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 20px;
+}
+ {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+using some of what we learned last year in sep10 css to make a simple black and gold background.
