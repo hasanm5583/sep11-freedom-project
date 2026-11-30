@@ -114,3 +114,7 @@ function drawHealthBar(fighter, x, y) {
 
   ctx.fillStyle = '#333';
   ctx.fillRect(x, y, barWidth, barHeight);
+
+
+### 11/30/26:
+I will now make a background for my game using a function then adding a background image as instructed in phaser.
