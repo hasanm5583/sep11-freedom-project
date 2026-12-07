@@ -133,3 +133,23 @@ this.add image (400,300,sky)
     gap: 10px;
 }
 using some of what we learned last year in sep10 css to make a simple black and gold background.
+
+### 12/7/26:
+
+For the next few learning logs I am going to stop the javascript phaser parts and start doing the index.html parts from SEP10 to get the html and CSS parts of my game done before applying visual interactive  javascripts
+
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karate Fighting Game - Shian Allan vs Hasan Mahmud </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="title-section">
+            <h1>KARATE WARRIORS </h1>
+            <p class="subtitle">Shian Allan vs Hasan Mahmud</p>
+        </div>
+
+                 
+    
+All this code does so far  is displays the name of my game and the name of my fighters while linking index.html with style.css displaying health bars and control commands
