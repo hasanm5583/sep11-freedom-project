@@ -149,6 +149,15 @@ For the next few learning logs I am going to stop the javascript phaser parts an
             <h1>KARATE WARRIORS </h1>
             <p class="subtitle">Shian Allan vs Hasan Mahmud</p>
         </div>
+          <canvas id="gameCanvas" width="1000" height="700" style="border: 4px solid #fbbf24; border-radius: 8px; display: block; margin: 20px auto; box-shadow: 0 0 20px rgba(251, 191, 36, 0.5);"></canvas>
+
+        <div class="controls">
+            <div class="status-info">
+                <div class="status-message">Use Keyboard: ← → (Move) | SPACE (Jump) | X (Punch) | Y (Kick) | R (Restart)</div>
+            </div>
+        </div>
+    </div>
+
 
                  
     
