@@ -1,8 +1,12 @@
 # Entry 2
 ##### 12/12/26
 
-Text
+### Content
 
-[Previous](entry01.md) | [Next](entry03.md)
+### Engineering Design Process 
+
+
+### Skills
+
 
 [Home](../README.md)
