@@ -153,7 +153,7 @@ For the next few learning logs I am going to stop the javascript phaser parts an
 
         <div class="controls">
             <div class="status-info">
-                <div class="status-message">Use Keyboard: ← → (Move) | SPACE (Jump) | X (Punch) | Y (Kick) | R (Restart)</div>
+                <div class="status-message">Use Keyboard:   (Move) | SPACE (Jump) | X (Punch) | Y (Kick) | R (Restart)</div>
             </div>
         </div>
     </div>
